@@ -1,16 +1,22 @@
-# untitled1
+# Flutter Calculator
 
-A new Flutter project.
+A single-screen calculator built with Flutter and Dart. It performs addition, subtraction, multiplication and division with decimal input.
 
-## Getting Started
+## Try it
 
-This project is a starting point for a Flutter application.
+With Flutter installed and a device or emulator available, run
 
-A few resources to get you started if this is your first Flutter project:
+```sh
+flutter pub get
+flutter run
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Enter `2.5 × 5 =` to see `12.5`. Enter `8 ÷ 0 =` to see the error state. Press **C** to clear the current selection and start again.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Implementation
+
+[CalculatorScreen](lib/main.dart) tracks the display, first operand and selected operator. Each calculation evaluates two operands. The app uses Dart floating-point numbers.
+
+## Checks
+
+Run `flutter analyze` and `flutter test`. The [widget tests](test/widget_test.dart) cover addition, decimal multiplication and division by zero.
